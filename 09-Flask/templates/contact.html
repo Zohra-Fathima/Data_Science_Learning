@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+
+<!-- customization -->
+
+{% block title %}contact page{% endblock %}
+
+{% block content %}
+  <h1>contact page</h1>
+  <p>welcome to the contact.html page</p>
+
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <ul class=flashes>
+        {% for message in messages %}
+          <li>{{ message }}</li>
+        {% endfor %}
+      </ul>
+  {% endif %}
+{% endwith %}
+
+{% endblock %}
+
+{% block footer %}
+      &copy; Copyright 2026 by <a href="www.apnacollege.in">apna college</a>.
+{% endblock %}
