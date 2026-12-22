@@ -6,7 +6,6 @@ load_dotenv("../08-GoogleAPI_keys/.env")
 api_key = os.getenv("AGENTIC_AI_KEY")
 
 print(api_key is not None)
-# GEMINI_API_KEY
 
 from agno.agent import Agent
 from agno.models.groq import Groq
